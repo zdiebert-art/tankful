@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-29T01:58:07.248Z",
+  "fetchedAt": "2026-11-29T21:13:51.323Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 146.9,
+  "marketAverage": 146.1,
   "stationCount": 6,
   "stations": [
     {
@@ -37,25 +37,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 147.9,
-      "reportedBy": "tommyz40",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
-    },
-    {
-      "id": "husky",
-      "name": "Husky Hwy 97",
-      "address": "10550 BC-97",
-      "lat": 50.0599,
-      "lng": -119.4007,
-      "zone": null,
-      "fuelBrand": "Husky",
-      "cstoreBrand": "CO-OP",
-      "logoBrand": null,
-      "discount": null,
-      "price": 147.9,
-      "reportedBy": "tommyz40",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "reportedBy": "tracer_b",
+      "reportedAgo": "5 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "supersave",
@@ -69,8 +53,24 @@
       "logoBrand": null,
       "discount": null,
       "price": 143.9,
-      "reportedBy": "dc180",
-      "reportedAgo": "3 Hours Ago",
+      "reportedBy": "am7174",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
+    },
+    {
+      "id": "parkway",
+      "name": "Parkway (Shell)",
+      "address": "11891 BC-97",
+      "lat": 50.093,
+      "lng": -119.3835,
+      "zone": null,
+      "fuelBrand": "Parkway",
+      "cstoreBrand": null,
+      "logoBrand": "Shell",
+      "discount": null,
+      "price": 142.9,
+      "reportedBy": "tracer_b",
+      "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
     {
@@ -85,7 +85,7 @@
       "logoBrand": null,
       "discount": null,
       "price": 147.9,
-      "reportedBy": "smarti_bear",
+      "reportedBy": "Ter99",
       "reportedAgo": "1 Hour Ago",
       "trust": "user"
     },
@@ -101,7 +101,7 @@
       "logoBrand": null,
       "discount": null,
       "price": 147.9,
-      "reportedBy": "smarti_bear",
+      "reportedBy": "Ter99",
       "reportedAgo": "1 Hour Ago",
       "trust": "user"
     }
