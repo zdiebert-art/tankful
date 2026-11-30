@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-29T21:14:15.228Z",
+  "fetchedAt": "2026-11-30T03:26:55.809Z",
   "region": "kelowna",
   "source": "gasbuddy.com",
-  "marketAverage": 150.5,
+  "marketAverage": 152.1,
   "stationCount": 35,
   "stations": [
     {
@@ -18,7 +18,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "clinton_wood",
-      "reportedAgo": "13 Hours Ago",
+      "reportedAgo": "20 Hours Ago",
       "trust": "stale"
     },
     {
@@ -34,7 +34,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -50,7 +50,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -66,7 +66,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -82,7 +82,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "lag33",
-      "reportedAgo": "15 Hours Ago",
+      "reportedAgo": "22 Hours Ago",
       "trust": "stale"
     },
     {
@@ -97,9 +97,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 145.9,
-      "reportedBy": "TheS8nt",
-      "reportedAgo": "31 Minutes Ago",
-      "trust": "user"
+      "reportedBy": "Owner",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "owner"
     },
     {
       "id": "kelowna-harvey-375",
@@ -112,9 +112,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 151.9,
-      "reportedBy": "susanackerman88",
-      "reportedAgo": "2 Hours Ago",
+      "price": 200.9,
+      "reportedBy": "Buddy_bgmdwd8j",
+      "reportedAgo": "1 Hour Ago",
       "trust": "user"
     },
     {
@@ -128,9 +128,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 151.9,
-      "reportedBy": "susanackerman88",
-      "reportedAgo": "4 Hours Ago",
+      "price": 150.9,
+      "reportedBy": "Cass1307",
+      "reportedAgo": "1 Hour Ago",
       "trust": "user"
     },
     {
@@ -146,7 +146,7 @@
       "discount": null,
       "price": 151.4,
       "reportedBy": "susanackerman88",
-      "reportedAgo": "4 Hours Ago",
+      "reportedAgo": "10 Hours Ago",
       "trust": "user"
     },
     {
@@ -160,10 +160,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 149.9,
-      "reportedBy": "marlonbart3",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 151.9,
+      "reportedBy": "Buddy_ggyamvew",
+      "reportedAgo": "4 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-gordon-2315",
@@ -176,9 +176,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 151.9,
-      "reportedBy": "markharries",
-      "reportedAgo": "8 Hours Ago",
+      "price": 159.9,
+      "reportedBy": "leeh32",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
     {
@@ -193,7 +193,7 @@
       "logoBrand": null,
       "discount": null,
       "price": 151.9,
-      "reportedBy": "ShyRosexo",
+      "reportedBy": "leeh32",
       "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
@@ -226,7 +226,7 @@
       "discount": null,
       "price": 148.9,
       "reportedBy": "Buddy_hf3zvz80",
-      "reportedAgo": "2 Hours Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -242,7 +242,7 @@
       "discount": null,
       "price": 148.9,
       "reportedBy": "Buddy_uf30pjtm",
-      "reportedAgo": "2 Hours Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -257,8 +257,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 151.9,
-      "reportedBy": "stevesaucier988",
-      "reportedAgo": "1 Hour Ago",
+      "reportedBy": "leeh32",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
     {
@@ -274,7 +274,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "materialgirl75",
-      "reportedAgo": "3 Hours Ago",
+      "reportedAgo": "10 Hours Ago",
       "trust": "user"
     },
     {
@@ -290,7 +290,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "smarti_bear",
-      "reportedAgo": "17 Hours Ago",
+      "reportedAgo": "23 Hours Ago",
       "trust": "stale"
     },
     {
@@ -306,7 +306,7 @@
       "discount": null,
       "price": 148.9,
       "reportedBy": "Owner",
-      "reportedAgo": "39 Minutes Ago",
+      "reportedAgo": "3 Hours Ago",
       "trust": "owner"
     },
     {
@@ -338,7 +338,7 @@
       "discount": null,
       "price": 147.9,
       "reportedBy": "materialgirl75",
-      "reportedAgo": "3 Hours Ago",
+      "reportedAgo": "10 Hours Ago",
       "trust": "user"
     },
     {
@@ -354,7 +354,7 @@
       "discount": null,
       "price": 150.4,
       "reportedBy": "materialgirl75",
-      "reportedAgo": "3 Hours Ago",
+      "reportedAgo": "10 Hours Ago",
       "trust": "user"
     },
     {
@@ -370,7 +370,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "materialgirl75",
-      "reportedAgo": "3 Hours Ago",
+      "reportedAgo": "10 Hours Ago",
       "trust": "user"
     },
     {
@@ -385,8 +385,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 150.9,
-      "reportedBy": "materialgirl75",
-      "reportedAgo": "3 Hours Ago",
+      "reportedBy": "tommyz40",
+      "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
     {
@@ -401,8 +401,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 147.9,
-      "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -418,7 +418,7 @@
       "discount": null,
       "price": 147.9,
       "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -434,7 +434,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "fw2550",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -450,7 +450,7 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "fw2550",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -466,7 +466,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "BWRTERRY",
-      "reportedAgo": "3 Hours Ago",
+      "reportedAgo": "9 Hours Ago",
       "trust": "user"
     },
     {
@@ -482,7 +482,7 @@
       "discount": null,
       "price": 151.4,
       "reportedBy": "ShyRosexo",
-      "reportedAgo": "2 Hours Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -497,8 +497,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 150.9,
-      "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedBy": "linconirmen",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -514,7 +514,7 @@
       "discount": null,
       "price": 147.9,
       "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -530,7 +530,7 @@
       "discount": null,
       "price": 147.9,
       "reportedBy": "ShyRosexo",
-      "reportedAgo": "2 Hours Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -546,7 +546,7 @@
       "discount": null,
       "price": 147.9,
       "reportedBy": "Owner",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "19 Minutes Ago",
       "trust": "owner"
     },
     {
@@ -562,12 +562,12 @@
       "discount": null,
       "price": 147.9,
       "reportedBy": "Owner",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "56 Minutes Ago",
       "trust": "owner"
     }
   ],
   "diagnostics": {
-    "parsedCount": 48,
+    "parsedCount": 47,
     "unmatched": [
       {
         "number": "525",
@@ -600,11 +600,6 @@
         "price": 151.4
       },
       {
-        "number": "11470",
-        "street": "Bottom Wood Lake Rd",
-        "price": 145.9
-      },
-      {
         "number": "11891",
         "street": "BC-97",
         "price": 142.9
@@ -617,6 +612,11 @@
       {
         "number": "9855",
         "street": "BC-97 N",
+        "price": 147.9
+      },
+      {
+        "number": "9531",
+        "street": "BC-97",
         "price": 147.9
       }
     ]

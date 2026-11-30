@@ -1,30 +1,10 @@
 {
-  "fetchedAt": "2026-11-29T21:13:51.323Z",
+  "fetchedAt": "2026-11-30T03:26:32.389Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
   "marketAverage": 146.1,
-  "stationCount": 6,
+  "stationCount": 5,
   "stations": [
-    {
-      "id": "canco",
-      "name": "Canco Woodsdale",
-      "address": "11470 Bottom Wood Lake Rd",
-      "lat": 50.076,
-      "lng": -119.3995,
-      "zone": null,
-      "fuelBrand": "Canco",
-      "cstoreBrand": "One Stop",
-      "logoBrand": null,
-      "discount": {
-        "type": "card",
-        "amount": 2,
-        "label": "with Canco card"
-      },
-      "price": 145.9,
-      "reportedBy": "Lizard_Warrior",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
-    },
     {
       "id": "petrocan-n",
       "name": "Petro-Canada North",
@@ -37,8 +17,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 147.9,
-      "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedBy": "dc180",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -53,8 +33,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 143.9,
-      "reportedBy": "am7174",
-      "reportedAgo": "1 Hour Ago",
+      "reportedBy": "dc180",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -70,7 +50,7 @@
       "discount": null,
       "price": 142.9,
       "reportedBy": "tracer_b",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -86,7 +66,7 @@
       "discount": null,
       "price": 147.9,
       "reportedBy": "Ter99",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -102,12 +82,12 @@
       "discount": null,
       "price": 147.9,
       "reportedBy": "Ter99",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 6,
+    "parsedCount": 5,
     "unmatched": []
   }
 }
