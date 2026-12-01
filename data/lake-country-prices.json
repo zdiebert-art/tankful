@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-11-30T03:26:32.389Z",
+  "fetchedAt": "2026-12-01T03:40:56.473Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 146.1,
-  "stationCount": 5,
+  "marketAverage": 145.9,
+  "stationCount": 6,
   "stations": [
     {
       "id": "petrocan-n",
@@ -17,8 +17,24 @@
       "logoBrand": null,
       "discount": null,
       "price": 147.9,
-      "reportedBy": "dc180",
-      "reportedAgo": "4 Hours Ago",
+      "reportedBy": "mo_mo_mo",
+      "reportedAgo": "9 Hours Ago",
+      "trust": "user"
+    },
+    {
+      "id": "husky",
+      "name": "Husky Hwy 97",
+      "address": "10550 BC-97",
+      "lat": 50.0599,
+      "lng": -119.4007,
+      "zone": null,
+      "fuelBrand": "Husky",
+      "cstoreBrand": "CO-OP",
+      "logoBrand": null,
+      "discount": null,
+      "price": 147.9,
+      "reportedBy": "mo_mo_mo",
+      "reportedAgo": "9 Hours Ago",
       "trust": "user"
     },
     {
@@ -32,9 +48,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 143.9,
-      "reportedBy": "dc180",
-      "reportedAgo": "4 Hours Ago",
+      "price": 140.9,
+      "reportedBy": "Jaskaran_brar",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -50,8 +66,8 @@
       "discount": null,
       "price": 142.9,
       "reportedBy": "tracer_b",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "shell-lc",
@@ -65,8 +81,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 147.9,
-      "reportedBy": "Ter99",
-      "reportedAgo": "8 Hours Ago",
+      "reportedBy": "Buddy_z22qfqaf",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -81,13 +97,19 @@
       "logoBrand": null,
       "discount": null,
       "price": 147.9,
-      "reportedBy": "Ter99",
-      "reportedAgo": "8 Hours Ago",
+      "reportedBy": "mo_mo_mo",
+      "reportedAgo": "9 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 5,
-    "unmatched": []
+    "parsedCount": 7,
+    "unmatched": [
+      {
+        "number": "350",
+        "street": "Carion Rd",
+        "price": 143.9
+      }
+    ]
   }
 }
