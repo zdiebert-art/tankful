@@ -1,10 +1,30 @@
 {
-  "fetchedAt": "2026-12-02T11:50:23.107Z",
+  "fetchedAt": "2026-12-03T15:53:26.126Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 165.5,
-  "stationCount": 5,
+  "marketAverage": 164.7,
+  "stationCount": 6,
   "stations": [
+    {
+      "id": "canco",
+      "name": "Canco Woodsdale",
+      "address": "11470 Bottom Wood Lake Rd",
+      "lat": 50.076,
+      "lng": -119.3995,
+      "zone": null,
+      "fuelBrand": "Canco",
+      "cstoreBrand": "One Stop",
+      "logoBrand": null,
+      "discount": {
+        "type": "card",
+        "amount": 2,
+        "label": "with Canco card"
+      },
+      "price": 163.9,
+      "reportedBy": "rsullivan25",
+      "reportedAgo": "17 Hours Ago",
+      "trust": "stale"
+    },
     {
       "id": "petrocan-n",
       "name": "Petro-Canada North",
@@ -18,8 +38,8 @@
       "discount": null,
       "price": 165.9,
       "reportedBy": "mo_mo_mo",
-      "reportedAgo": "12 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "husky",
@@ -34,8 +54,8 @@
       "discount": null,
       "price": 165.9,
       "reportedBy": "mo_mo_mo",
-      "reportedAgo": "12 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "supersave",
@@ -48,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 163.9,
-      "reportedBy": "bigmuddy44s",
-      "reportedAgo": "11 Hours Ago",
+      "price": 160.9,
+      "reportedBy": "am7174",
+      "reportedAgo": "1 Hour Ago",
       "trust": "user"
     },
     {
@@ -66,8 +86,8 @@
       "discount": null,
       "price": 165.9,
       "reportedBy": "mo_mo_mo",
-      "reportedAgo": "12 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "chevron",
@@ -82,18 +102,12 @@
       "discount": null,
       "price": 165.9,
       "reportedBy": "mo_mo_mo",
-      "reportedAgo": "12 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     }
   ],
   "diagnostics": {
     "parsedCount": 6,
-    "unmatched": [
-      {
-        "number": "350",
-        "street": "Carion Rd",
-        "price": 143.9
-      }
-    ]
+    "unmatched": []
   }
 }
