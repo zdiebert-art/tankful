@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-04T08:54:53.405Z",
+  "fetchedAt": "2026-12-04T21:26:21.742Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 163.7,
+  "marketAverage": 163.6,
   "stationCount": 6,
   "stations": [
     {
@@ -38,8 +38,8 @@
       "discount": null,
       "price": 163.9,
       "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "10 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "22 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "husky",
@@ -52,9 +52,9 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 163.9,
-      "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "10 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "hockeyian",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -68,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 160.9,
-      "reportedBy": "am7174",
-      "reportedAgo": "11 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "hockeyian",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -84,9 +84,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 165.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "2 Hours Ago",
+      "price": 163.9,
+      "reportedBy": "hockeyian",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -101,8 +101,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 163.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "2 Hours Ago",
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "9 Hours Ago",
       "trust": "user"
     }
   ],
