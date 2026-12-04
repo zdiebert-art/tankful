@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-03T15:53:26.126Z",
+  "fetchedAt": "2026-12-04T08:54:53.405Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 164.7,
+  "marketAverage": 163.7,
   "stationCount": 6,
   "stations": [
     {
@@ -22,7 +22,7 @@
       },
       "price": 163.9,
       "reportedBy": "rsullivan25",
-      "reportedAgo": "17 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -36,10 +36,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 165.9,
-      "reportedBy": "mo_mo_mo",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 163.9,
+      "reportedBy": "FRENCHMUSTANG",
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "husky",
@@ -52,10 +52,10 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 165.9,
-      "reportedBy": "mo_mo_mo",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 163.9,
+      "reportedBy": "FRENCHMUSTANG",
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "supersave",
@@ -70,7 +70,7 @@
       "discount": null,
       "price": 160.9,
       "reportedBy": "am7174",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -85,9 +85,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 165.9,
-      "reportedBy": "mo_mo_mo",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "2 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -100,14 +100,20 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 165.9,
-      "reportedBy": "mo_mo_mo",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 163.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "2 Hours Ago",
+      "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 6,
-    "unmatched": []
+    "parsedCount": 7,
+    "unmatched": [
+      {
+        "number": "350",
+        "street": "Carion Rd",
+        "price": 160.9
+      }
+    ]
   }
 }
