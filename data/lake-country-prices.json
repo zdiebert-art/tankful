@@ -1,30 +1,10 @@
 {
-  "fetchedAt": "2026-12-04T21:26:21.742Z",
+  "fetchedAt": "2026-12-05T03:32:58.495Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 163.6,
-  "stationCount": 6,
+  "marketAverage": 162.7,
+  "stationCount": 5,
   "stations": [
-    {
-      "id": "canco",
-      "name": "Canco Woodsdale",
-      "address": "11470 Bottom Wood Lake Rd",
-      "lat": 50.076,
-      "lng": -119.3995,
-      "zone": null,
-      "fuelBrand": "Canco",
-      "cstoreBrand": "One Stop",
-      "logoBrand": null,
-      "discount": {
-        "type": "card",
-        "amount": 2,
-        "label": "with Canco card"
-      },
-      "price": 163.9,
-      "reportedBy": "rsullivan25",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
-    },
     {
       "id": "petrocan-n",
       "name": "Petro-Canada North",
@@ -36,10 +16,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 163.9,
-      "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "22 Hours Ago",
-      "trust": "stale"
+      "price": 162.9,
+      "reportedBy": "SCOOTIELAMB",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
     },
     {
       "id": "husky",
@@ -53,8 +33,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 162.9,
-      "reportedBy": "hockeyian",
-      "reportedAgo": "4 Hours Ago",
+      "reportedBy": "adeline18",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -68,9 +48,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "hockeyian",
-      "reportedAgo": "4 Hours Ago",
+      "price": 160.9,
+      "reportedBy": "adeline18",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -85,8 +65,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 163.9,
-      "reportedBy": "hockeyian",
-      "reportedAgo": "4 Hours Ago",
+      "reportedBy": "SCOOTIELAMB",
+      "reportedAgo": "1 Hour Ago",
       "trust": "user"
     },
     {
@@ -100,14 +80,14 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 163.9,
-      "reportedBy": "materialgirl75",
-      "reportedAgo": "9 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "BCFella",
+      "reportedAgo": "57 Minutes Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 7,
+    "parsedCount": 6,
     "unmatched": [
       {
         "number": "350",
