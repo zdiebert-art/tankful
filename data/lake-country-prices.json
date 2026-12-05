@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-05T03:32:58.495Z",
+  "fetchedAt": "2026-12-05T21:25:20.337Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 162.7,
+  "marketAverage": 162.5,
   "stationCount": 5,
   "stations": [
     {
@@ -18,8 +18,8 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "SCOOTIELAMB",
-      "reportedAgo": "1 Hour Ago",
-      "trust": "user"
+      "reportedAgo": "19 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "husky",
@@ -32,9 +32,9 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "adeline18",
-      "reportedAgo": "3 Hours Ago",
+      "price": 161.9,
+      "reportedBy": "Buddy_rn7g621u",
+      "reportedAgo": "32 Minutes Ago",
       "trust": "user"
     },
     {
@@ -49,9 +49,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 160.9,
-      "reportedBy": "adeline18",
-      "reportedAgo": "3 Hours Ago",
-      "trust": "user"
+      "reportedBy": "dc180",
+      "reportedAgo": "16 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "shell-lc",
@@ -66,8 +66,8 @@
       "discount": null,
       "price": 163.9,
       "reportedBy": "SCOOTIELAMB",
-      "reportedAgo": "1 Hour Ago",
-      "trust": "user"
+      "reportedAgo": "19 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "chevron",
@@ -81,19 +81,13 @@
       "logoBrand": null,
       "discount": null,
       "price": 162.9,
-      "reportedBy": "BCFella",
-      "reportedAgo": "57 Minutes Ago",
+      "reportedBy": "Buddy_fxze86f0",
+      "reportedAgo": "6 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 6,
-    "unmatched": [
-      {
-        "number": "350",
-        "street": "Carion Rd",
-        "price": 160.9
-      }
-    ]
+    "parsedCount": 5,
+    "unmatched": []
   }
 }
