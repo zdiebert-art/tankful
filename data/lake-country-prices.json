@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-06T03:17:51.830Z",
+  "fetchedAt": "2026-12-06T21:17:29.728Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 161.2,
+  "marketAverage": 161.1,
   "stationCount": 6,
   "stations": [
     {
@@ -16,10 +16,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "SCOOTIELAMB",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 161.9,
+      "reportedBy": "Buddy_3tmfde8u",
+      "reportedAgo": "3 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "husky",
@@ -33,8 +33,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 161.9,
-      "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "6 Hours Ago",
+      "reportedBy": "Buddy_3tmfde8u",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -48,9 +48,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "dc180",
-      "reportedAgo": "36 Minutes Ago",
+      "price": 157.9,
+      "reportedBy": "Buddy_3tmfde8u",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -66,8 +66,8 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "DaMama55",
-      "reportedAgo": "5 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "23 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "shell-lc",
@@ -80,10 +80,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 163.9,
-      "reportedBy": "SCOOTIELAMB",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 162.9,
+      "reportedBy": "FRENCHMUSTANG",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -96,14 +96,20 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "Buddy_fxze86f0",
-      "reportedAgo": "12 Hours Ago",
+      "price": 161.9,
+      "reportedBy": "FRENCHMUSTANG",
+      "reportedAgo": "1 Hour Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 6,
-    "unmatched": []
+    "parsedCount": 7,
+    "unmatched": [
+      {
+        "number": "350",
+        "street": "Carion Rd",
+        "price": 160.9
+      }
+    ]
   }
 }
