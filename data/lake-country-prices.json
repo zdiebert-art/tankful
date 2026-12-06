@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-05T21:25:20.337Z",
+  "fetchedAt": "2026-12-06T03:17:51.830Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 162.5,
-  "stationCount": 5,
+  "marketAverage": 161.2,
+  "stationCount": 6,
   "stations": [
     {
       "id": "petrocan-n",
@@ -18,7 +18,7 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "SCOOTIELAMB",
-      "reportedAgo": "19 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -34,7 +34,7 @@
       "discount": null,
       "price": 161.9,
       "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "32 Minutes Ago",
+      "reportedAgo": "6 Hours Ago",
       "trust": "user"
     },
     {
@@ -48,10 +48,26 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 160.9,
+      "price": 155.9,
       "reportedBy": "dc180",
-      "reportedAgo": "16 Hours Ago",
-      "trust": "stale"
+      "reportedAgo": "36 Minutes Ago",
+      "trust": "user"
+    },
+    {
+      "id": "parkway",
+      "name": "Parkway (Shell)",
+      "address": "11891 BC-97",
+      "lat": 50.093,
+      "lng": -119.3835,
+      "zone": null,
+      "fuelBrand": "Parkway",
+      "cstoreBrand": null,
+      "logoBrand": "Shell",
+      "discount": null,
+      "price": 159.9,
+      "reportedBy": "DaMama55",
+      "reportedAgo": "5 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "shell-lc",
@@ -66,7 +82,7 @@
       "discount": null,
       "price": 163.9,
       "reportedBy": "SCOOTIELAMB",
-      "reportedAgo": "19 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -82,12 +98,12 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "Buddy_fxze86f0",
-      "reportedAgo": "6 Hours Ago",
+      "reportedAgo": "12 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 5,
+    "parsedCount": 6,
     "unmatched": []
   }
 }
