@@ -1,10 +1,30 @@
 {
-  "fetchedAt": "2026-12-06T21:17:29.728Z",
+  "fetchedAt": "2026-12-07T03:18:52.366Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 161.1,
-  "stationCount": 6,
+  "marketAverage": 159.6,
+  "stationCount": 7,
   "stations": [
+    {
+      "id": "canco",
+      "name": "Canco Woodsdale",
+      "address": "11470 Bottom Wood Lake Rd",
+      "lat": 50.076,
+      "lng": -119.3995,
+      "zone": null,
+      "fuelBrand": "Canco",
+      "cstoreBrand": "One Stop",
+      "logoBrand": null,
+      "discount": {
+        "type": "card",
+        "amount": 2,
+        "label": "with Canco card"
+      },
+      "price": 157.9,
+      "reportedBy": "Buddy_ywtkq6pq",
+      "reportedAgo": "5 Hours Ago",
+      "trust": "user"
+    },
     {
       "id": "petrocan-n",
       "name": "Petro-Canada North",
@@ -17,8 +37,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 161.9,
-      "reportedBy": "Buddy_3tmfde8u",
-      "reportedAgo": "3 Hours Ago",
+      "reportedBy": "z3coupe",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -33,8 +53,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 161.9,
-      "reportedBy": "Buddy_3tmfde8u",
-      "reportedAgo": "3 Hours Ago",
+      "reportedBy": "z3coupe",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -48,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 157.9,
-      "reportedBy": "Buddy_3tmfde8u",
-      "reportedAgo": "3 Hours Ago",
+      "price": 150.9,
+      "reportedBy": "dc180",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
     {
@@ -66,7 +86,7 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "DaMama55",
-      "reportedAgo": "23 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -81,8 +101,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 162.9,
-      "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "1 Hour Ago",
+      "reportedBy": "z3coupe",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -97,13 +117,13 @@
       "logoBrand": null,
       "discount": null,
       "price": 161.9,
-      "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "1 Hour Ago",
+      "reportedBy": "z3coupe",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 7,
+    "parsedCount": 8,
     "unmatched": [
       {
         "number": "350",
