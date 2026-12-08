@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-08T03:04:44.387Z",
+  "fetchedAt": "2026-12-08T14:07:15.684Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 159.6,
+  "marketAverage": 158.9,
   "stationCount": 7,
   "stations": [
     {
@@ -86,8 +86,8 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "22 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "shell-lc",
@@ -100,10 +100,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "z3coupe",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "7 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -116,10 +116,10 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 161.9,
-      "reportedBy": "z3coupe",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "7 Hours Ago",
+      "trust": "user"
     }
   ],
   "diagnostics": {
