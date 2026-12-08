@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T03:18:52.366Z",
+  "fetchedAt": "2026-12-08T03:04:44.387Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
   "marketAverage": 159.6,
@@ -22,8 +22,8 @@
       },
       "price": 157.9,
       "reportedBy": "Buddy_ywtkq6pq",
-      "reportedAgo": "5 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "petrocan-n",
@@ -38,8 +38,8 @@
       "discount": null,
       "price": 161.9,
       "reportedBy": "z3coupe",
-      "reportedAgo": "4 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "husky",
@@ -54,8 +54,8 @@
       "discount": null,
       "price": 161.9,
       "reportedBy": "z3coupe",
-      "reportedAgo": "4 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "supersave",
@@ -70,8 +70,8 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "dc180",
-      "reportedAgo": "2 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "parkway",
@@ -85,9 +85,9 @@
       "logoBrand": "Shell",
       "discount": null,
       "price": 159.9,
-      "reportedBy": "DaMama55",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "reportedBy": "Buddy_yygz535e",
+      "reportedAgo": "11 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "shell-lc",
@@ -102,8 +102,8 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "z3coupe",
-      "reportedAgo": "4 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "chevron",
@@ -118,8 +118,8 @@
       "discount": null,
       "price": 161.9,
       "reportedBy": "z3coupe",
-      "reportedAgo": "4 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     }
   ],
   "diagnostics": {
@@ -128,7 +128,7 @@
       {
         "number": "350",
         "street": "Carion Rd",
-        "price": 160.9
+        "price": 150.9
       }
     ]
   }
