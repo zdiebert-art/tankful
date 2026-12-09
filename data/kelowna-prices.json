@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-08T14:07:43.778Z",
+  "fetchedAt": "2026-12-09T14:38:26.985Z",
   "region": "kelowna",
   "source": "gasbuddy.com",
-  "marketAverage": 160.5,
-  "stationCount": 35,
+  "marketAverage": 161.1,
+  "stationCount": 36,
   "stations": [
     {
       "id": "kelowna-ethel-1189",
@@ -17,7 +17,7 @@
       "logoBrand": null,
       "discount": null,
       "price": 161.9,
-      "reportedBy": "orison",
+      "reportedBy": "clinton_wood",
       "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
@@ -32,9 +32,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "grand001",
-      "reportedAgo": "22 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "hankthecrank23",
+      "reportedAgo": "19 Hours Ago",
       "trust": "stale"
     },
     {
@@ -49,8 +49,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "elcheapokelowna",
-      "reportedAgo": "15 Hours Ago",
+      "reportedBy": "wyndsom",
+      "reportedAgo": "16 Hours Ago",
       "trust": "stale"
     },
     {
@@ -65,8 +65,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "elcheapokelowna",
-      "reportedAgo": "15 Hours Ago",
+      "reportedBy": "wyndsom",
+      "reportedAgo": "16 Hours Ago",
       "trust": "stale"
     },
     {
@@ -80,10 +80,10 @@
       "cstoreBrand": "Circle K",
       "logoBrand": null,
       "discount": null,
-      "price": 160.9,
-      "reportedBy": "lag33",
-      "reportedAgo": "15 Hours Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "ramjet649",
+      "reportedAgo": "35 Minutes Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-baron-2203",
@@ -97,9 +97,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 154.9,
-      "reportedBy": "Owner",
-      "reportedAgo": "2 Minutes Ago",
-      "trust": "owner"
+      "reportedBy": "fw2550",
+      "reportedAgo": "9 Minutes Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-harvey-375",
@@ -112,9 +112,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 160.9,
+      "price": 162.9,
       "reportedBy": "SSieben",
-      "reportedAgo": "13 Hours Ago",
+      "reportedAgo": "14 Hours Ago",
       "trust": "stale"
     },
     {
@@ -128,9 +128,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 160.4,
-      "reportedBy": "visitor",
-      "reportedAgo": "1 Day Ago",
+      "price": 162.9,
+      "reportedBy": "hankthecrank23",
+      "reportedAgo": "19 Hours Ago",
       "trust": "stale"
     },
     {
@@ -144,9 +144,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "elcheapokelowna",
-      "reportedAgo": "15 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "hankthecrank23",
+      "reportedAgo": "19 Hours Ago",
       "trust": "stale"
     },
     {
@@ -160,9 +160,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
+      "price": 162.9,
       "reportedBy": "SSieben",
-      "reportedAgo": "13 Hours Ago",
+      "reportedAgo": "14 Hours Ago",
       "trust": "stale"
     },
     {
@@ -176,9 +176,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "SSieben",
-      "reportedAgo": "18 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "Santa_Tom",
+      "reportedAgo": "15 Hours Ago",
       "trust": "stale"
     },
     {
@@ -192,9 +192,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 165.9,
+      "price": 159.9,
       "reportedBy": "markharries",
-      "reportedAgo": "54 Minutes Ago",
+      "reportedAgo": "1 Hour Ago",
       "trust": "user"
     },
     {
@@ -209,8 +209,24 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "jeweledberry",
-      "reportedAgo": "20 Hours Ago",
+      "reportedBy": "linconirmen",
+      "reportedAgo": "23 Hours Ago",
+      "trust": "stale"
+    },
+    {
+      "id": "kelowna-gordon-3802",
+      "name": "Canco · One Stop",
+      "address": "3802 Gordon Dr",
+      "lat": null,
+      "lng": null,
+      "zone": "mission",
+      "fuelBrand": "Canco",
+      "cstoreBrand": "One Stop",
+      "logoBrand": null,
+      "discount": null,
+      "price": 162.9,
+      "reportedBy": "FuelFreakster",
+      "reportedAgo": "16 Hours Ago",
       "trust": "stale"
     },
     {
@@ -226,8 +242,8 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "SSieben",
-      "reportedAgo": "12 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "14 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "kelowna-lakeshore-3968",
@@ -241,8 +257,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "SSieben",
-      "reportedAgo": "12 Hours Ago",
+      "reportedBy": "toochido",
+      "reportedAgo": "10 Hours Ago",
       "trust": "user"
     },
     {
@@ -256,9 +272,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 160.9,
-      "reportedBy": "stevesaucier988",
-      "reportedAgo": "21 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "wyndsom",
+      "reportedAgo": "16 Hours Ago",
       "trust": "stale"
     },
     {
@@ -272,10 +288,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 161.9,
-      "reportedBy": "spencer6413",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 162.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-bc33e-125",
@@ -288,10 +304,10 @@
       "cstoreBrand": "7-Eleven",
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "Kelowna365",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 163.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-bc33w-1435",
@@ -304,9 +320,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 157.4,
+      "price": 157.9,
       "reportedBy": "Owner",
-      "reportedAgo": "36 Minutes Ago",
+      "reportedAgo": "6 Minutes Ago",
       "trust": "owner"
     },
     {
@@ -320,9 +336,9 @@
       "cstoreBrand": "One Stop",
       "logoBrand": null,
       "discount": null,
-      "price": 159.4,
+      "price": 159.9,
       "reportedBy": "Owner",
-      "reportedAgo": "36 Minutes Ago",
+      "reportedAgo": "1 Hour Ago",
       "trust": "owner"
     },
     {
@@ -336,10 +352,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 161.9,
-      "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 150.9,
+      "reportedBy": "Buddy_bgmdwd8j",
+      "reportedAgo": "4 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-bc33w-340",
@@ -352,10 +368,10 @@
       "cstoreBrand": "GOmarket",
       "logoBrand": null,
       "discount": null,
-      "price": 161.4,
-      "reportedBy": "spencer6413",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 160.9,
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "3 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-bc33w-365",
@@ -368,10 +384,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "99tcdyna",
-      "reportedAgo": "18 Hours Ago",
-      "trust": "stale"
+      "price": 162.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-bc33w-720",
@@ -401,9 +417,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "SSieben",
-      "reportedAgo": "19 Hours Ago",
-      "trust": "stale"
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "9 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-edwards-150",
@@ -417,9 +433,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "SSieben",
-      "reportedAgo": "19 Hours Ago",
-      "trust": "stale"
+      "reportedBy": "Ziggy4412",
+      "reportedAgo": "11 Minutes Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-underhill-1836",
@@ -432,10 +448,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 160.9,
-      "reportedBy": "fw2550",
-      "reportedAgo": "15 Hours Ago",
-      "trust": "stale"
+      "price": 162.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-underhill-1849",
@@ -448,10 +464,10 @@
       "cstoreBrand": "Superstore",
       "logoBrand": null,
       "discount": null,
-      "price": 159.4,
-      "reportedBy": "Buddy_gy4ktpu0",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "price": 162.9,
+      "reportedBy": "darcyedm",
+      "reportedAgo": "17 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "kelowna-bc97n-2380",
@@ -464,10 +480,10 @@
       "cstoreBrand": "Smart Stop 24/7",
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "elcheapokelowna",
-      "reportedAgo": "15 Hours Ago",
-      "trust": "stale"
+      "price": 163.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-bc97n-2491",
@@ -481,9 +497,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "elcheapokelowna",
-      "reportedAgo": "15 Hours Ago",
-      "trust": "stale"
+      "reportedBy": "tommyz40",
+      "reportedAgo": "9 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-bc97n-2693",
@@ -496,10 +512,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "elcheapokelowna",
-      "reportedAgo": "15 Hours Ago",
-      "trust": "stale"
+      "price": 162.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "9 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "kelowna-sexsmith-3491",
@@ -513,7 +529,7 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "SSieben",
+      "reportedBy": "hankthecrank23",
       "reportedAgo": "19 Hours Ago",
       "trust": "stale"
     },
@@ -529,8 +545,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 159.9,
-      "reportedBy": "SSieben",
-      "reportedAgo": "19 Hours Ago",
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "18 Hours Ago",
       "trust": "stale"
     },
     {
@@ -546,7 +562,7 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "Owner",
-      "reportedAgo": "7 Minutes Ago",
+      "reportedAgo": "8 Minutes Ago",
       "trust": "owner"
     },
     {
@@ -562,7 +578,7 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "Owner",
-      "reportedAgo": "6 Minutes Ago",
+      "reportedAgo": "8 Minutes Ago",
       "trust": "owner"
     }
   ],
@@ -572,12 +588,12 @@
       {
         "number": "525",
         "street": "BC-97 S",
-        "price": 163.9
+        "price": 162.9
       },
       {
         "number": "2220",
         "street": "Boucherie Rd",
-        "price": 161.9
+        "price": 160.9
       },
       {
         "number": "2097",
@@ -600,24 +616,24 @@
         "price": 150.9
       },
       {
-        "number": "11470",
-        "street": "Bottom Wood Lake Rd",
-        "price": 157.9
-      },
-      {
         "number": "10550",
         "street": "BC-97",
-        "price": 161.9
+        "price": 159.9
       },
       {
         "number": "11891",
         "street": "BC-97",
-        "price": 159.9
+        "price": 150.9
       },
       {
         "number": "11751",
         "street": "BC-97",
         "price": 150.9
+      },
+      {
+        "number": "9855",
+        "street": "BC-97 N",
+        "price": 162.9
       }
     ]
   }

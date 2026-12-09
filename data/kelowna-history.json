@@ -1,6 +1,6 @@
 {
   "region": "kelowna",
-  "updatedAt": "2026-12-08T14:07:43.778Z",
+  "updatedAt": "2026-12-09T14:38:26.985Z",
   "samples": [
     {
       "at": "2026-05-14T12:00:00.000Z",
@@ -1151,6 +1151,11 @@
       "at": "2026-12-08T14:07:43.778Z",
       "marketAverage": 160.5,
       "stationCount": 35
+    },
+    {
+      "at": "2026-12-09T14:38:26.985Z",
+      "marketAverage": 161.1,
+      "stationCount": 36
     }
   ]
 }

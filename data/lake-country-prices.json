@@ -1,30 +1,10 @@
 {
-  "fetchedAt": "2026-12-08T14:07:15.684Z",
+  "fetchedAt": "2026-12-09T14:38:00.029Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 158.9,
-  "stationCount": 7,
+  "marketAverage": 158.4,
+  "stationCount": 6,
   "stations": [
-    {
-      "id": "canco",
-      "name": "Canco Woodsdale",
-      "address": "11470 Bottom Wood Lake Rd",
-      "lat": 50.076,
-      "lng": -119.3995,
-      "zone": null,
-      "fuelBrand": "Canco",
-      "cstoreBrand": "One Stop",
-      "logoBrand": null,
-      "discount": {
-        "type": "card",
-        "amount": 2,
-        "label": "with Canco card"
-      },
-      "price": 157.9,
-      "reportedBy": "Buddy_ywtkq6pq",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
-    },
     {
       "id": "petrocan-n",
       "name": "Petro-Canada North",
@@ -36,10 +16,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 161.9,
-      "reportedBy": "z3coupe",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 162.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "9 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "husky",
@@ -52,9 +32,9 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 161.9,
-      "reportedBy": "z3coupe",
-      "reportedAgo": "1 Day Ago",
+      "price": 159.9,
+      "reportedBy": "Buddy_c1qkdc2x",
+      "reportedAgo": "16 Hours Ago",
       "trust": "stale"
     },
     {
@@ -69,8 +49,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 150.9,
-      "reportedBy": "dc180",
-      "reportedAgo": "1 Day Ago",
+      "reportedBy": "Buddy_c1qkdc2x",
+      "reportedAgo": "16 Hours Ago",
       "trust": "stale"
     },
     {
@@ -84,8 +64,8 @@
       "cstoreBrand": null,
       "logoBrand": "Shell",
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "Buddy_yygz535e",
+      "price": 150.9,
+      "reportedBy": "torino17",
       "reportedAgo": "22 Hours Ago",
       "trust": "stale"
     },
@@ -100,9 +80,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "7 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -116,14 +96,14 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "7 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 8,
+    "parsedCount": 7,
     "unmatched": [
       {
         "number": "350",
