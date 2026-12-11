@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-10T05:36:55.131Z",
+  "fetchedAt": "2026-12-11T06:40:49.947Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 159.9,
+  "marketAverage": 157.5,
   "stationCount": 7,
   "stations": [
     {
@@ -21,8 +21,8 @@
         "label": "with Canco card"
       },
       "price": 159.9,
-      "reportedBy": "kenbobbc",
-      "reportedAgo": "2 Hours Ago",
+      "reportedBy": "bigmuddy44s",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -36,9 +36,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "LNKinEnd",
-      "reportedAgo": "10 Hours Ago",
+      "price": 158.9,
+      "reportedBy": "Buddy_c1qkdc2x",
+      "reportedAgo": "9 Hours Ago",
       "trust": "user"
     },
     {
@@ -52,10 +52,10 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
+      "price": 158.9,
       "reportedBy": "Buddy_c1qkdc2x",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "reportedAgo": "9 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "supersave",
@@ -68,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "Bert53",
-      "reportedAgo": "8 Hours Ago",
+      "price": 155.9,
+      "reportedBy": "dc180",
+      "reportedAgo": "48 Minutes Ago",
       "trust": "user"
     },
     {
@@ -86,8 +86,8 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "torino17",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "shell-lc",
@@ -100,9 +100,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "Bert53",
-      "reportedAgo": "8 Hours Ago",
+      "price": 158.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "7 Minutes Ago",
       "trust": "user"
     },
     {
@@ -116,9 +116,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "btfbcoa",
-      "reportedAgo": "12 Hours Ago",
+      "price": 158.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "7 Minutes Ago",
       "trust": "user"
     }
   ],
@@ -128,7 +128,7 @@
       {
         "number": "350",
         "street": "Carion Rd",
-        "price": 150.9
+        "price": 159.9
       }
     ]
   }
