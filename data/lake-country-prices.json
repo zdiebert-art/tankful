@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-12T06:28:13.366Z",
+  "fetchedAt": "2026-12-13T05:08:39.224Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 157,
+  "marketAverage": 156.6,
   "stationCount": 7,
   "stations": [
     {
@@ -22,7 +22,7 @@
       },
       "price": 159.9,
       "reportedBy": "bigmuddy44s",
-      "reportedAgo": "1 Day Ago",
+      "reportedAgo": "2 Days Ago",
       "trust": "stale"
     },
     {
@@ -38,7 +38,7 @@
       "discount": null,
       "price": 158.9,
       "reportedBy": "Buddy_c1qkdc2x",
-      "reportedAgo": "1 Day Ago",
+      "reportedAgo": "2 Days Ago",
       "trust": "stale"
     },
     {
@@ -52,10 +52,10 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 158.9,
-      "reportedBy": "Buddy_c1qkdc2x",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 157.9,
+      "reportedBy": "Buddy_rn7g621u",
+      "reportedAgo": "12 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "supersave",
@@ -69,8 +69,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 152.9,
-      "reportedBy": "dc180",
-      "reportedAgo": "3 Hours Ago",
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "57 Minutes Ago",
       "trust": "user"
     },
     {
@@ -86,7 +86,7 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "torino17",
-      "reportedAgo": "1 Day Ago",
+      "reportedAgo": "13 Hours Ago",
       "trust": "stale"
     },
     {
@@ -100,9 +100,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 158.9,
-      "reportedBy": "TbayBoo",
-      "reportedAgo": "11 Hours Ago",
+      "price": 157.9,
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
     {
@@ -116,20 +116,14 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 158.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "5 Hours Ago",
+      "price": 157.9,
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 8,
-    "unmatched": [
-      {
-        "number": "350",
-        "street": "Carion Rd",
-        "price": 159.9
-      }
-    ]
+    "parsedCount": 7,
+    "unmatched": []
   }
 }
