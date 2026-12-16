@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-15T10:52:27.430Z",
+  "fetchedAt": "2026-12-16T06:32:30.143Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 153,
+  "marketAverage": 157.2,
   "stationCount": 7,
   "stations": [
     {
@@ -20,10 +20,10 @@
         "amount": 2,
         "label": "with Canco card"
       },
-      "price": 149.9,
+      "price": 159.9,
       "reportedBy": "visitor",
-      "reportedAgo": "17 Hours Ago",
-      "trust": "stale"
+      "reportedAgo": "4 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "petrocan-n",
@@ -36,10 +36,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "mikegreen05",
-      "reportedAgo": "17 Hours Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "7 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "husky",
@@ -52,10 +52,10 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "mikegreen05",
-      "reportedAgo": "17 Hours Ago",
-      "trust": "stale"
+      "price": 154.9,
+      "reportedBy": "murboz65",
+      "reportedAgo": "10 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "supersave",
@@ -68,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 144.9,
-      "reportedBy": "Jaskaran_brar",
-      "reportedAgo": "10 Hours Ago",
+      "price": 152.9,
+      "reportedBy": "am7174",
+      "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
     {
@@ -86,7 +86,7 @@
       "discount": null,
       "price": 152.9,
       "reportedBy": "mikegreen05",
-      "reportedAgo": "17 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -100,10 +100,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "stevesaucier988",
-      "reportedAgo": "16 Hours Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "kik01",
+      "reportedAgo": "3 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -116,10 +116,10 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "mikegreen05",
-      "reportedAgo": "17 Hours Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "kik01",
+      "reportedAgo": "3 Hours Ago",
+      "trust": "user"
     }
   ],
   "diagnostics": {
