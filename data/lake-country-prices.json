@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-17T09:41:47.233Z",
+  "fetchedAt": "2026-12-17T18:22:11.894Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 156.3,
+  "marketAverage": 155.9,
   "stationCount": 7,
   "stations": [
     {
@@ -38,7 +38,7 @@
       "discount": null,
       "price": 154.9,
       "reportedBy": "murboz65",
-      "reportedAgo": "17 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -54,7 +54,7 @@
       "discount": null,
       "price": 153.9,
       "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "14 Hours Ago",
+      "reportedAgo": "23 Hours Ago",
       "trust": "stale"
     },
     {
@@ -68,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 152.9,
-      "reportedBy": "red_152",
-      "reportedAgo": "10 Hours Ago",
+      "price": 149.9,
+      "reportedBy": "am7174",
+      "reportedAgo": "54 Minutes Ago",
       "trust": "user"
     },
     {
@@ -86,7 +86,7 @@
       "discount": null,
       "price": 152.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "13 Hours Ago",
+      "reportedAgo": "22 Hours Ago",
       "trust": "stale"
     },
     {
@@ -102,7 +102,7 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "murboz65",
-      "reportedAgo": "17 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -118,7 +118,7 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "murboz65",
-      "reportedAgo": "17 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     }
   ],
