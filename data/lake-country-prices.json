@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-17T18:22:11.894Z",
+  "fetchedAt": "2026-12-17T22:45:53.076Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 155.9,
+  "marketAverage": 153.9,
   "stationCount": 7,
   "stations": [
     {
@@ -54,7 +54,7 @@
       "discount": null,
       "price": 153.9,
       "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "23 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -70,7 +70,7 @@
       "discount": null,
       "price": 149.9,
       "reportedBy": "am7174",
-      "reportedAgo": "54 Minutes Ago",
+      "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
     {
@@ -84,10 +84,10 @@
       "cstoreBrand": null,
       "logoBrand": "Shell",
       "discount": null,
-      "price": 152.9,
+      "price": 150.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "22 Hours Ago",
-      "trust": "stale"
+      "reportedAgo": "37 Minutes Ago",
+      "trust": "user"
     },
     {
       "id": "shell-lc",
@@ -100,10 +100,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "murboz65",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 153.9,
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "2 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -116,14 +116,20 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "murboz65",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 153.9,
+      "reportedBy": "materialgirl75",
+      "reportedAgo": "2 Hours Ago",
+      "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 7,
-    "unmatched": []
+    "parsedCount": 8,
+    "unmatched": [
+      {
+        "number": "350",
+        "street": "Carion Rd",
+        "price": 149.9
+      }
+    ]
   }
 }
