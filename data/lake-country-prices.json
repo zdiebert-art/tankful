@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T02:00:48.892Z",
+  "fetchedAt": "2026-12-18T08:08:27.139Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
   "marketAverage": 152.9,
@@ -50,8 +50,8 @@
       "discount": null,
       "price": 149.9,
       "reportedBy": "am7174",
-      "reportedAgo": "8 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "14 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "parkway",
@@ -66,7 +66,7 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "3 Hours Ago",
+      "reportedAgo": "10 Hours Ago",
       "trust": "user"
     },
     {
@@ -82,7 +82,7 @@
       "discount": null,
       "price": 153.9,
       "reportedBy": "materialgirl75",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -98,7 +98,7 @@
       "discount": null,
       "price": 153.9,
       "reportedBy": "materialgirl75",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     }
   ],
