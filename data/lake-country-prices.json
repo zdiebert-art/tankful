@@ -1,26 +1,10 @@
 {
-  "fetchedAt": "2026-12-18T22:01:14.169Z",
+  "fetchedAt": "2026-12-19T01:19:21.616Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 152.5,
-  "stationCount": 5,
+  "marketAverage": 151.9,
+  "stationCount": 4,
   "stations": [
-    {
-      "id": "husky",
-      "name": "Husky Hwy 97",
-      "address": "10550 BC-97",
-      "lat": 50.0599,
-      "lng": -119.4007,
-      "zone": null,
-      "fuelBrand": "Husky",
-      "cstoreBrand": "CO-OP",
-      "logoBrand": null,
-      "discount": null,
-      "price": 153.9,
-      "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "2 Days Ago",
-      "trust": "stale"
-    },
     {
       "id": "supersave",
       "name": "Super Save Lake Country",
@@ -32,9 +16,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 149.9,
-      "reportedBy": "am7174",
-      "reportedAgo": "8 Hours Ago",
+      "price": 148.9,
+      "reportedBy": "dc180",
+      "reportedAgo": "51 Minutes Ago",
       "trust": "user"
     },
     {
@@ -50,7 +34,7 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "23 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -87,7 +71,7 @@
     }
   ],
   "diagnostics": {
-    "parsedCount": 6,
+    "parsedCount": 5,
     "unmatched": [
       {
         "number": "350",
