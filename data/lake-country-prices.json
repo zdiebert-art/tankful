@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-19T01:19:21.616Z",
+  "fetchedAt": "2026-12-19T07:41:47.408Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 151.9,
+  "marketAverage": 151.7,
   "stationCount": 4,
   "stations": [
     {
@@ -18,7 +18,7 @@
       "discount": null,
       "price": 148.9,
       "reportedBy": "dc180",
-      "reportedAgo": "51 Minutes Ago",
+      "reportedAgo": "7 Hours Ago",
       "trust": "user"
     },
     {
@@ -64,10 +64,10 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 153.9,
-      "reportedBy": "materialgirl75",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 152.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "3 Hours Ago",
+      "trust": "user"
     }
   ],
   "diagnostics": {
