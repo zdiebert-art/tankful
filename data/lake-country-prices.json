@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-19T21:11:44.461Z",
+  "fetchedAt": "2026-12-20T00:48:57.290Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 151.5,
-  "stationCount": 5,
+  "marketAverage": 151.7,
+  "stationCount": 4,
   "stations": [
     {
       "id": "husky",
@@ -18,7 +18,7 @@
       "discount": null,
       "price": 151.9,
       "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "4 Hours Ago",
+      "reportedAgo": "7 Hours Ago",
       "trust": "user"
     },
     {
@@ -33,25 +33,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 148.9,
-      "reportedBy": "am7174",
-      "reportedAgo": "6 Hours Ago",
+      "reportedBy": "dc180",
+      "reportedAgo": "49 Minutes Ago",
       "trust": "user"
-    },
-    {
-      "id": "parkway",
-      "name": "Parkway (Shell)",
-      "address": "11891 BC-97",
-      "lat": 50.093,
-      "lng": -119.3835,
-      "zone": null,
-      "fuelBrand": "Parkway",
-      "cstoreBrand": null,
-      "logoBrand": "Shell",
-      "discount": null,
-      "price": 150.9,
-      "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
     },
     {
       "id": "shell-lc",
@@ -66,7 +50,7 @@
       "discount": null,
       "price": 152.9,
       "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -82,18 +66,12 @@
       "discount": null,
       "price": 152.9,
       "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "1 Hour Ago",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 6,
-    "unmatched": [
-      {
-        "number": "350",
-        "street": "Carion Rd",
-        "price": 149.9
-      }
-    ]
+    "parsedCount": 4,
+    "unmatched": []
   }
 }
