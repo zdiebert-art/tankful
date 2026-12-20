@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-20T17:50:28.412Z",
+  "fetchedAt": "2026-12-20T21:27:23.742Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 151.6,
+  "marketAverage": 151.7,
   "stationCount": 6,
   "stations": [
     {
@@ -17,8 +17,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 151.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "3 Hours Ago",
+      "reportedBy": "shevken59",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
     {
@@ -33,8 +33,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 151.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "3 Hours Ago",
+      "reportedBy": "shevken59",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
     {
@@ -48,8 +48,8 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 148.9,
-      "reportedBy": "am7174",
+      "price": 150.9,
+      "reportedBy": "shevken59",
       "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
@@ -66,7 +66,7 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "2 Hours Ago",
+      "reportedAgo": "6 Hours Ago",
       "trust": "user"
     },
     {
@@ -81,9 +81,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 152.9,
-      "reportedBy": "FRENCHMUSTANG",
-      "reportedAgo": "21 Hours Ago",
-      "trust": "stale"
+      "reportedBy": "shevken59",
+      "reportedAgo": "2 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -96,9 +96,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 152.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "3 Hours Ago",
+      "price": 151.9,
+      "reportedBy": "shevken59",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     }
   ],
