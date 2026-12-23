@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-22T20:00:33.311Z",
+  "fetchedAt": "2026-12-23T00:21:19.659Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 155.9,
+  "marketAverage": 157.5,
   "stationCount": 7,
   "stations": [
     {
@@ -22,7 +22,7 @@
       },
       "price": 147.9,
       "reportedBy": "dc180",
-      "reportedAgo": "13 Minutes Ago",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -38,7 +38,7 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "mo_mo_mo",
-      "reportedAgo": "46 Minutes Ago",
+      "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
     {
@@ -69,8 +69,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 160.9,
-      "reportedBy": "dc180",
-      "reportedAgo": "13 Minutes Ago",
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "50 Minutes Ago",
       "trust": "user"
     },
     {
@@ -102,7 +102,7 @@
       "discount": null,
       "price": 164.9,
       "reportedBy": "mo_mo_mo",
-      "reportedAgo": "47 Minutes Ago",
+      "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
     {
@@ -116,9 +116,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 151.9,
-      "reportedBy": "mo_mo_mo",
-      "reportedAgo": "46 Minutes Ago",
+      "price": 162.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     }
   ],
