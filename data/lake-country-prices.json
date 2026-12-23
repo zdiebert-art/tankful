@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-23T07:04:51.195Z",
+  "fetchedAt": "2026-12-23T19:41:40.040Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 158.4,
-  "stationCount": 6,
+  "marketAverage": 159.3,
+  "stationCount": 5,
   "stations": [
     {
       "id": "canco",
@@ -22,8 +22,8 @@
       },
       "price": 147.9,
       "reportedBy": "dc180",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "23 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "petrocan-n",
@@ -38,8 +38,8 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "mo_mo_mo",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "supersave",
@@ -52,26 +52,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 160.9,
+      "price": 157.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "7 Hours Ago",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
-    },
-    {
-      "id": "parkway",
-      "name": "Parkway (Shell)",
-      "address": "11891 BC-97",
-      "lat": 50.093,
-      "lng": -119.3835,
-      "zone": null,
-      "fuelBrand": "Parkway",
-      "cstoreBrand": null,
-      "logoBrand": "Shell",
-      "discount": null,
-      "price": 150.9,
-      "reportedBy": "torino17",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
     },
     {
       "id": "shell-lc",
@@ -86,8 +70,8 @@
       "discount": null,
       "price": 164.9,
       "reportedBy": "mo_mo_mo",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "chevron",
@@ -102,12 +86,12 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "9 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "22 Hours Ago",
+      "trust": "stale"
     }
   ],
   "diagnostics": {
-    "parsedCount": 7,
+    "parsedCount": 6,
     "unmatched": [
       {
         "number": "350",
