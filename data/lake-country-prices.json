@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-24T00:05:30.707Z",
+  "fetchedAt": "2026-12-24T07:14:03.984Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 161.3,
+  "marketAverage": 160.9,
   "stationCount": 5,
   "stations": [
     {
@@ -22,7 +22,7 @@
       },
       "price": 157.9,
       "reportedBy": "Buddy_ekkknj08",
-      "reportedAgo": "56 Minutes Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -52,8 +52,8 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 157.9,
-      "reportedBy": "rx7racerca",
+      "price": 155.9,
+      "reportedBy": "Jaskaran_brar",
       "reportedAgo": "6 Hours Ago",
       "trust": "user"
     },
