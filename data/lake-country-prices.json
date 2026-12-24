@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-24T07:14:03.984Z",
+  "fetchedAt": "2026-12-24T19:32:00.379Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 160.9,
-  "stationCount": 5,
+  "marketAverage": 158,
+  "stationCount": 7,
   "stations": [
     {
       "id": "canco",
@@ -22,8 +22,8 @@
       },
       "price": 157.9,
       "reportedBy": "Buddy_ekkknj08",
-      "reportedAgo": "8 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "20 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "petrocan-n",
@@ -36,10 +36,26 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "mo_mo_mo",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "VanIsleRover",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
+    },
+    {
+      "id": "husky",
+      "name": "Husky Hwy 97",
+      "address": "10550 BC-97",
+      "lat": 50.0599,
+      "lng": -119.4007,
+      "zone": null,
+      "fuelBrand": "Husky",
+      "cstoreBrand": "CO-OP",
+      "logoBrand": null,
+      "discount": null,
+      "price": 159.9,
+      "reportedBy": "VanIsleRover",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
     },
     {
       "id": "supersave",
@@ -52,9 +68,25 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "Jaskaran_brar",
-      "reportedAgo": "6 Hours Ago",
+      "price": 157.9,
+      "reportedBy": "VanIsleRover",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
+    },
+    {
+      "id": "parkway",
+      "name": "Parkway (Shell)",
+      "address": "11891 BC-97",
+      "lat": 50.093,
+      "lng": -119.3835,
+      "zone": null,
+      "fuelBrand": "Parkway",
+      "cstoreBrand": null,
+      "logoBrand": "Shell",
+      "discount": null,
+      "price": 150.9,
+      "reportedBy": "murtle123",
+      "reportedAgo": "1 Hour Ago",
       "trust": "user"
     },
     {
@@ -68,10 +100,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 164.9,
-      "reportedBy": "mo_mo_mo",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "VanIsleRover",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -84,19 +116,19 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 162.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "VanIsleRover",
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 6,
+    "parsedCount": 8,
     "unmatched": [
       {
         "number": "350",
         "street": "Carion Rd",
-        "price": 145.9
+        "price": 155.9
       }
     ]
   }
