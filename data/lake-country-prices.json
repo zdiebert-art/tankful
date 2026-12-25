@@ -1,30 +1,10 @@
 {
-  "fetchedAt": "2026-12-25T19:25:20.372Z",
+  "fetchedAt": "2026-12-25T23:50:44.212Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 156.4,
-  "stationCount": 7,
+  "marketAverage": 155.2,
+  "stationCount": 6,
   "stations": [
-    {
-      "id": "canco",
-      "name": "Canco Woodsdale",
-      "address": "11470 Bottom Wood Lake Rd",
-      "lat": 50.076,
-      "lng": -119.3995,
-      "zone": null,
-      "fuelBrand": "Canco",
-      "cstoreBrand": "One Stop",
-      "logoBrand": null,
-      "discount": {
-        "type": "card",
-        "amount": 2,
-        "label": "with Canco card"
-      },
-      "price": 157.9,
-      "reportedBy": "Buddy_ekkknj08",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
-    },
     {
       "id": "petrocan-n",
       "name": "Petro-Canada North",
@@ -37,9 +17,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 156.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "17 Hours Ago",
-      "trust": "stale"
+      "reportedBy": "jbattistel",
+      "reportedAgo": "4 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "husky",
@@ -52,10 +32,10 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "VanIsleRover",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 156.9,
+      "reportedBy": "jbattistel",
+      "reportedAgo": "4 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "supersave",
@@ -70,7 +50,7 @@
       "discount": null,
       "price": 152.7,
       "reportedBy": "dc180",
-      "reportedAgo": "18 Minutes Ago",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -100,10 +80,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "VanIsleRover",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 156.9,
+      "reportedBy": "jbattistel",
+      "reportedAgo": "4 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -117,13 +97,13 @@
       "logoBrand": null,
       "discount": null,
       "price": 156.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "12 Hours Ago",
+      "reportedBy": "jbattistel",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 8,
+    "parsedCount": 7,
     "unmatched": [
       {
         "number": "350",
