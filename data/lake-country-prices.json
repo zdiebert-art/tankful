@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-25T05:46:54.598Z",
+  "fetchedAt": "2026-12-25T19:25:20.372Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 156.6,
+  "marketAverage": 156.4,
   "stationCount": 7,
   "stations": [
     {
@@ -38,8 +38,8 @@
       "discount": null,
       "price": 156.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "3 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "17 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "husky",
@@ -54,8 +54,8 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "VanIsleRover",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "supersave",
@@ -68,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 153.9,
-      "reportedBy": "Jaskaran_brar",
-      "reportedAgo": "5 Hours Ago",
+      "price": 152.7,
+      "reportedBy": "dc180",
+      "reportedAgo": "18 Minutes Ago",
       "trust": "user"
     },
     {
@@ -86,8 +86,8 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "murtle123",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "shell-lc",
@@ -102,8 +102,8 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "VanIsleRover",
-      "reportedAgo": "11 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "1 Day Ago",
+      "trust": "stale"
     },
     {
       "id": "chevron",
@@ -118,7 +118,7 @@
       "discount": null,
       "price": 156.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "4 Hours Ago",
+      "reportedAgo": "12 Hours Ago",
       "trust": "user"
     }
   ],
