@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-25T00:10:40.244Z",
+  "fetchedAt": "2026-12-25T05:46:54.598Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 157.5,
+  "marketAverage": 156.6,
   "stationCount": 7,
   "stations": [
     {
@@ -36,9 +36,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "VanIsleRover",
-      "reportedAgo": "6 Hours Ago",
+      "price": 156.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -54,7 +54,7 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "VanIsleRover",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -70,7 +70,7 @@
       "discount": null,
       "price": 153.9,
       "reportedBy": "Jaskaran_brar",
-      "reportedAgo": "15 Minutes Ago",
+      "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
     {
@@ -86,7 +86,7 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "murtle123",
-      "reportedAgo": "6 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -102,7 +102,7 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "VanIsleRover",
-      "reportedAgo": "6 Hours Ago",
+      "reportedAgo": "11 Hours Ago",
       "trust": "user"
     },
     {
@@ -116,9 +116,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 159.9,
-      "reportedBy": "VanIsleRover",
-      "reportedAgo": "6 Hours Ago",
+      "price": 156.9,
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     }
   ],
