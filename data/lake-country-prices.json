@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T02:47:01.328Z",
+  "fetchedAt": "2026-12-28T11:10:39.842Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
   "marketAverage": 154.7,
@@ -22,7 +22,7 @@
       },
       "price": 155.9,
       "reportedBy": "pereirawayne20",
-      "reportedAgo": "21 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -38,8 +38,8 @@
       "discount": null,
       "price": 155.9,
       "reportedBy": "Wombat_ua",
-      "reportedAgo": "5 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "13 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "husky",
@@ -54,8 +54,8 @@
       "discount": null,
       "price": 155.9,
       "reportedBy": "Wombat_ua",
-      "reportedAgo": "5 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "13 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "supersave",
@@ -70,8 +70,8 @@
       "discount": null,
       "price": 149.9,
       "reportedBy": "Wombat_ua",
-      "reportedAgo": "5 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "13 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "chevron",
@@ -86,7 +86,7 @@
       "discount": null,
       "price": 155.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "17 Minutes Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     }
   ],
