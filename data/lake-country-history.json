@@ -1,6 +1,6 @@
 {
   "region": "lake-country",
-  "updatedAt": "2026-12-28T11:10:39.842Z",
+  "updatedAt": "2026-12-29T06:46:14.067Z",
   "samples": [
     {
       "at": "2026-05-12T12:00:00.000Z",
@@ -958,12 +958,7 @@
       "stationCount": 6
     },
     {
-      "at": "2026-11-28T20:51:26.774Z",
-      "marketAverage": 146.9,
-      "stationCount": 6
-    },
-    {
-      "at": "2026-11-29T01:58:07.248Z",
+      "at": "2026-11-29T12:00:00.000Z",
       "marketAverage": 146.9,
       "stationCount": 6
     },
@@ -1261,6 +1256,11 @@
       "at": "2026-12-28T11:10:39.842Z",
       "marketAverage": 154.7,
       "stationCount": 5
+    },
+    {
+      "at": "2026-12-29T06:46:14.067Z",
+      "marketAverage": 152.8,
+      "stationCount": 7
     }
   ]
 }

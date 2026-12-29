@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-28T11:10:39.842Z",
+  "fetchedAt": "2026-12-29T06:46:14.067Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 154.7,
-  "stationCount": 5,
+  "marketAverage": 152.8,
+  "stationCount": 7,
   "stations": [
     {
       "id": "canco",
@@ -22,7 +22,7 @@
       },
       "price": 155.9,
       "reportedBy": "pereirawayne20",
-      "reportedAgo": "1 Day Ago",
+      "reportedAgo": "2 Days Ago",
       "trust": "stale"
     },
     {
@@ -36,10 +36,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "Wombat_ua",
-      "reportedAgo": "13 Hours Ago",
-      "trust": "stale"
+      "price": 154.9,
+      "reportedBy": "Rahul_Saini",
+      "reportedAgo": "6 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "husky",
@@ -52,10 +52,10 @@
       "cstoreBrand": "CO-OP",
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "Wombat_ua",
-      "reportedAgo": "13 Hours Ago",
-      "trust": "stale"
+      "price": 152.9,
+      "reportedBy": "Buddy_rn7g621u",
+      "reportedAgo": "2 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "supersave",
@@ -68,10 +68,42 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 149.9,
-      "reportedBy": "Wombat_ua",
+      "price": 144.9,
+      "reportedBy": "rampreetk",
+      "reportedAgo": "47 Minutes Ago",
+      "trust": "user"
+    },
+    {
+      "id": "parkway",
+      "name": "Parkway (Shell)",
+      "address": "11891 BC-97",
+      "lat": 50.093,
+      "lng": -119.3835,
+      "zone": null,
+      "fuelBrand": "Parkway",
+      "cstoreBrand": null,
+      "logoBrand": "Shell",
+      "discount": null,
+      "price": 150.9,
+      "reportedBy": "Buddy_yygz535e",
       "reportedAgo": "13 Hours Ago",
       "trust": "stale"
+    },
+    {
+      "id": "shell-lc",
+      "name": "Shell Lake Country",
+      "address": "9531 BC-97",
+      "lat": 50.0407,
+      "lng": -119.4108,
+      "zone": null,
+      "fuelBrand": "Shell",
+      "cstoreBrand": null,
+      "logoBrand": null,
+      "discount": null,
+      "price": 154.9,
+      "reportedBy": "Rahul_Saini",
+      "reportedAgo": "6 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -84,14 +116,14 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "8 Hours Ago",
+      "price": 154.9,
+      "reportedBy": "rampreetk",
+      "reportedAgo": "46 Minutes Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 5,
+    "parsedCount": 7,
     "unmatched": []
   }
 }
