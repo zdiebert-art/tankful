@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-30T09:13:59.650Z",
+  "fetchedAt": "2026-12-30T20:13:20.845Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 150.2,
+  "marketAverage": 152.3,
   "stationCount": 7,
   "stations": [
     {
@@ -22,8 +22,8 @@
       },
       "price": 144.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "5 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "16 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "petrocan-n",
@@ -38,8 +38,8 @@
       "discount": null,
       "price": 149.9,
       "reportedBy": "tommyz40",
-      "reportedAgo": "10 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "21 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "husky",
@@ -68,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 144.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "5 Hours Ago",
+      "price": 142.9,
+      "reportedBy": "am7174",
+      "reportedAgo": "15 Minutes Ago",
       "trust": "user"
     },
     {
@@ -84,10 +84,10 @@
       "cstoreBrand": null,
       "logoBrand": "Shell",
       "discount": null,
-      "price": 150.9,
+      "price": 149.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "15 Hours Ago",
-      "trust": "stale"
+      "reportedAgo": "1 Hour Ago",
+      "trust": "user"
     },
     {
       "id": "shell-lc",
@@ -100,9 +100,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 152.9,
-      "reportedBy": "tommyz40",
-      "reportedAgo": "10 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "kik01",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
     {
@@ -116,9 +116,9 @@
       "cstoreBrand": "On the Run",
       "logoBrand": null,
       "discount": null,
-      "price": 154.9,
-      "reportedBy": "tommyz40",
-      "reportedAgo": "10 Hours Ago",
+      "price": 162.9,
+      "reportedBy": "kik01",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     }
   ],
