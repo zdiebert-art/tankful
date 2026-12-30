@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-29T20:53:23.684Z",
+  "fetchedAt": "2026-12-30T02:02:16.356Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 151.2,
+  "marketAverage": 150.2,
   "stationCount": 7,
   "stations": [
     {
@@ -22,7 +22,7 @@
       },
       "price": 144.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "3 Hours Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -36,9 +36,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 152.9,
-      "reportedBy": "campbellderek",
-      "reportedAgo": "1 Hour Ago",
+      "price": 149.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "3 Hours Ago",
       "trust": "user"
     },
     {
@@ -54,7 +54,7 @@
       "discount": null,
       "price": 152.9,
       "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "17 Hours Ago",
+      "reportedAgo": "22 Hours Ago",
       "trust": "stale"
     },
     {
@@ -68,9 +68,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 146.9,
-      "reportedBy": "campbellderek",
-      "reportedAgo": "1 Hour Ago",
+      "price": 144.9,
+      "reportedBy": "Jaskaran_brar",
+      "reportedAgo": "2 Hours Ago",
       "trust": "user"
     },
     {
@@ -86,7 +86,7 @@
       "discount": null,
       "price": 150.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "3 Hours Ago",
+      "reportedAgo": "8 Hours Ago",
       "trust": "user"
     },
     {
@@ -100,10 +100,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 154.9,
-      "reportedBy": "Rahul_Saini",
-      "reportedAgo": "20 Hours Ago",
-      "trust": "stale"
+      "price": 152.9,
+      "reportedBy": "tommyz40",
+      "reportedAgo": "3 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -117,9 +117,9 @@
       "logoBrand": null,
       "discount": null,
       "price": 154.9,
-      "reportedBy": "rampreetk",
-      "reportedAgo": "14 Hours Ago",
-      "trust": "stale"
+      "reportedBy": "tommyz40",
+      "reportedAgo": "3 Hours Ago",
+      "trust": "user"
     }
   ],
   "diagnostics": {

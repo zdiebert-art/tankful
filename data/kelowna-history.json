@@ -1,6 +1,6 @@
 {
   "region": "kelowna",
-  "updatedAt": "2026-12-29T20:53:48.884Z",
+  "updatedAt": "2026-12-30T02:02:47.563Z",
   "samples": [
     {
       "at": "2026-05-14T12:00:00.000Z",
@@ -949,12 +949,7 @@
     },
     {
       "at": "2026-11-29T12:00:00.000Z",
-      "marketAverage": 151,
-      "stationCount": 35
-    },
-    {
-      "at": "2026-11-29T21:14:15.228Z",
-      "marketAverage": 150.5,
+      "marketAverage": 150.8,
       "stationCount": 35
     },
     {
@@ -1266,6 +1261,11 @@
       "at": "2026-12-29T20:53:48.884Z",
       "marketAverage": 153,
       "stationCount": 35
+    },
+    {
+      "at": "2026-12-30T02:02:47.563Z",
+      "marketAverage": 151.7,
+      "stationCount": 36
     }
   ]
 }
