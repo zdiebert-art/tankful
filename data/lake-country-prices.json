@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-31T09:07:05.767Z",
+  "fetchedAt": "2026-12-31T20:30:43.944Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 154.7,
+  "marketAverage": 160.4,
   "stationCount": 6,
   "stations": [
     {
@@ -20,10 +20,10 @@
         "amount": 2,
         "label": "with Canco card"
       },
-      "price": 144.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
+      "price": 162.9,
+      "reportedBy": "Buddy_eq56a335",
+      "reportedAgo": "2 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "petrocan-n",
@@ -38,8 +38,8 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "tommyz40",
-      "reportedAgo": "9 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "21 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "supersave",
@@ -52,9 +52,9 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 144.9,
-      "reportedBy": "rx7racerca",
-      "reportedAgo": "5 Hours Ago",
+      "price": 160.9,
+      "reportedBy": "am7174",
+      "reportedAgo": "4 Hours Ago",
       "trust": "user"
     },
     {
@@ -70,7 +70,7 @@
       "discount": null,
       "price": 149.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "14 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -86,7 +86,7 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "kik01",
-      "reportedAgo": "14 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -102,8 +102,8 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "tommyz40",
-      "reportedAgo": "9 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "21 Hours Ago",
+      "trust": "stale"
     }
   ],
   "diagnostics": {
@@ -112,7 +112,7 @@
       {
         "number": "350",
         "street": "Carion Rd",
-        "price": 144.9
+        "price": 160.9
       }
     ]
   }
