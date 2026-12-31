@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-31T01:44:32.973Z",
+  "fetchedAt": "2026-12-31T09:07:05.767Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 154.5,
-  "stationCount": 7,
+  "marketAverage": 154.7,
+  "stationCount": 6,
   "stations": [
     {
       "id": "canco",
@@ -22,7 +22,7 @@
       },
       "price": 144.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "22 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -38,24 +38,8 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "tommyz40",
-      "reportedAgo": "2 Hours Ago",
+      "reportedAgo": "9 Hours Ago",
       "trust": "user"
-    },
-    {
-      "id": "husky",
-      "name": "Husky Hwy 97",
-      "address": "10550 BC-97",
-      "lat": 50.0599,
-      "lng": -119.4007,
-      "zone": null,
-      "fuelBrand": "Husky",
-      "cstoreBrand": "CO-OP",
-      "logoBrand": null,
-      "discount": null,
-      "price": 152.9,
-      "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "1 Day Ago",
-      "trust": "stale"
     },
     {
       "id": "supersave",
@@ -69,8 +53,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 144.9,
-      "reportedBy": "Buddy_jafpu9mj",
-      "reportedAgo": "4 Hours Ago",
+      "reportedBy": "rx7racerca",
+      "reportedAgo": "5 Hours Ago",
       "trust": "user"
     },
     {
@@ -86,8 +70,8 @@
       "discount": null,
       "price": 149.9,
       "reportedBy": "Buddy_yygz535e",
-      "reportedAgo": "7 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "14 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "shell-lc",
@@ -102,8 +86,8 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "kik01",
-      "reportedAgo": "7 Hours Ago",
-      "trust": "user"
+      "reportedAgo": "14 Hours Ago",
+      "trust": "stale"
     },
     {
       "id": "chevron",
@@ -118,12 +102,12 @@
       "discount": null,
       "price": 162.9,
       "reportedBy": "tommyz40",
-      "reportedAgo": "2 Hours Ago",
+      "reportedAgo": "9 Hours Ago",
       "trust": "user"
     }
   ],
   "diagnostics": {
-    "parsedCount": 8,
+    "parsedCount": 7,
     "unmatched": [
       {
         "number": "350",
