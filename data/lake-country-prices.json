@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2027-01-01T20:50:28.819Z",
+  "fetchedAt": "2027-01-02T01:53:09.797Z",
   "region": "lake-country",
   "source": "gasbuddy.com",
-  "marketAverage": 157.5,
+  "marketAverage": 158,
   "stationCount": 7,
   "stations": [
     {
@@ -38,7 +38,7 @@
       "discount": null,
       "price": 155.9,
       "reportedBy": "carlyl",
-      "reportedAgo": "21 Hours Ago",
+      "reportedAgo": "1 Day Ago",
       "trust": "stale"
     },
     {
@@ -54,7 +54,7 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "Buddy_rn7g621u",
-      "reportedAgo": "15 Hours Ago",
+      "reportedAgo": "20 Hours Ago",
       "trust": "stale"
     },
     {
@@ -69,8 +69,8 @@
       "logoBrand": null,
       "discount": null,
       "price": 157.9,
-      "reportedBy": "am7174",
-      "reportedAgo": "5 Hours Ago",
+      "reportedBy": "dc180",
+      "reportedAgo": "1 Hour Ago",
       "trust": "user"
     },
     {
@@ -100,10 +100,10 @@
       "cstoreBrand": null,
       "logoBrand": null,
       "discount": null,
-      "price": 155.9,
-      "reportedBy": "carlyl",
-      "reportedAgo": "21 Hours Ago",
-      "trust": "stale"
+      "price": 159.9,
+      "reportedBy": "Buddy_qn3bv6tt",
+      "reportedAgo": "2 Hours Ago",
+      "trust": "user"
     },
     {
       "id": "chevron",
@@ -118,7 +118,7 @@
       "discount": null,
       "price": 159.9,
       "reportedBy": "rx7racerca",
-      "reportedAgo": "5 Hours Ago",
+      "reportedAgo": "10 Hours Ago",
       "trust": "user"
     }
   ],
